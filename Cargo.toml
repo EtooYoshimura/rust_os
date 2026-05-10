@@ -1,0 +1,12 @@
+[package]
+name = "rust_os"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+bootloader = "0.9"
+spin = "0.9"
+
+[[bin]]
+name = "rust_os"
+path = "src/main.rs"
