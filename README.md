@@ -29,13 +29,16 @@ sudo apt install -y qemu-system-x86 build-essential curl git
 rustup component add rust-src
 rustup component add llvm-tools-preview
 cargo install bootimage
-Сборка
+
+## Сборка
 cargo bootimage
-Запуск
+
+## Запуск
 qemu-system-x86_64 \
   -drive format=raw,file=target/x86_64-rust_os/debug/bootimage-rust_os.bin \
   -display curses
-Ожидаемый вывод
+
+## Ожидаемый вывод
 Hello from Rust kernel!
 This is printf-like output.
 Number: 42
